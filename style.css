@@ -1,0 +1,76 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+    
+}.container{
+    background-color: rgb(66, 63, 200);
+    min-height:100vh;
+    border:10px solid #1D1E4C;
+
+}
+.content{
+    max-width: 900px;
+    margin:0 auto;
+}
+.top_section{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    align-items: flex-end;
+}
+.top_section h1{
+    font-size:60px;
+    font-weight:bold;
+    color: #1d1e;
+    text-transform:uppercase ;
+}
+.top_section h4{
+    text-align:end;
+    font-size:30px;
+}
+.image,img{
+    border-radius: 50%;
+    overflow: hidden;
+    height: 320px;
+    width:300px;
+}
+.about_section{
+    margin-top:20px;
+}
+.about_section h2{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.about_section p{
+    font-size: 20px;
+    line-height: 1.6;
+    letter-spacing:1.2 ;
+    text-align: justify;
+}
+.biography_section{
+    margin-top: 30px 0px;
+}
+.biography_section h3{
+    margin-top:20px;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.biography_section ul{
+    list-style-type: disc;
+    margin-left: 20px;
+}
+.biography_section li{
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+ 
+}
+footer{
+    margin-top: 40px;
+    text-align: end;
+    font-size: 18px;
+    margin-bottom: 10px;
+    }
